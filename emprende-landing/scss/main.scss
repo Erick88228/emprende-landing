@@ -1,0 +1,27 @@
+// Importar parciales
+@use'variables' as v;
+@use 'mixins' as m;
+* { margin: 0; padding: 0; box-sizing: border-box;}
+
+body{
+    font-family: v.$fuente-base;
+    background: v.$color-claro;
+    color: v.$color-oscuro;
+    line-height: 1.6;
+}
+
+//------HEADER----
+.site-header{
+    background:  v.$color-oscuro;
+
+// Anidamiento: .nav dentro del .site-header
+.nav{
+    @include m.contenedor;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}    
+.logo 
+}
